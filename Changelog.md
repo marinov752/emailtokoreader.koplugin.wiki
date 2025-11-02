@@ -1,5 +1,3 @@
-# Changelog
-
 All notable changes to Email to KOReader will be documented in this file.
 
 ## [1.0.0] - 2025-11-02
